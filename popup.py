@@ -5,3 +5,4 @@ import sys, subprocess
 sys.stdin.read()
 
 subprocess.Popen(["/Users/aniketh/claude-popup-notifier/bubble"])
+3

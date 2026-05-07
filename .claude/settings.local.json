@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x *)",
+      "Read(//Users/aniketh/.claude/**)",
+      "Bash(pkill -f \"popup.py\")"
+    ]
+  }
+}
