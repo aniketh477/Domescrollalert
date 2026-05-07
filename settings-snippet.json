@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|idle_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 ~/claude-popup-notifier/popup.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
